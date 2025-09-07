@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Descuentos</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Calculadora de Descuentos</h2>
+        <div class="input-group">
+            <label for="precio" class="label-small">Precio</label>
+            <input type="number" id="precio" placeholder="Precio" min="0">
+        </div>
+        <div class="input-group">
+            <label for="descuento" class="label-small">Descuento (%)</label>
+            <input type="number" id="descuento" placeholder="%" min="0" max="100">
+        </div>
+        <div class="result">
+            <span>Monto descontado:</span>
+            <span id="montoDescontado">$0.00</span>
+        </div>
+        <div class="result final">
+            <span>Precio final:</span>
+            <span id="precioFinal">$0.00</span>
+        </div>
+    </div>
+    <script src="discountCalculator.js"></script>
+</body>
+</html>

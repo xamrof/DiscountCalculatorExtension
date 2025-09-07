@@ -1,0 +1,85 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+    margin: 0;
+    padding: 0;
+}
+.container {
+    width: 200px;
+    margin: 0;
+    background: #fff;
+    border-radius: 0;
+    box-shadow: 0 4px 16px rgba(60, 72, 88, 0.12);
+    padding: 20px 20px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h2 {
+    color: #6366f1;
+    margin-bottom: 18px;
+    font-weight: 600;
+    font-size: 1.3rem;
+}
+.input-group {
+    width: 100%;
+    margin-bottom: 16px;
+}
+.input-group label {
+    display: block;
+    margin-bottom: 4px;
+    color: #64748b;
+    font-size: 0.88rem;
+    font-weight: 500;
+}
+.label-small {
+    font-size: 0.82rem;
+    color: #7b8494;
+    font-weight: 400;
+    
+}
+.input-group input {
+    width: 100%;
+    padding: 4px 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: border-color 0.2s;
+    outline: none;
+    box-sizing: border-box;
+}
+.input-group input:focus {
+    border-color: #6366f1;
+}
+.result {
+    margin-top: 10px;
+    font-size: 1.02rem;
+    color: #334155;
+    background: #f1f5f9;
+    padding: 8px 14px;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 12px 12px 0 0;
+    border-bottom: 2px solid #e0e7ff;
+    box-sizing: border-box;
+}
+.result.final {
+    margin-top: 0;
+    background: #e0e7ff;
+    border-radius: 0 0 12px 12px;
+    border-top: none;
+    box-sizing: border-box;
+}
+#montoDescontado {
+    font-weight: bold;
+    color: #10b981;
+    font-size: 1.08rem;
+}
+#precioFinal {
+    font-weight: bold;
+    color: #6366f1;
+    font-size: 1.08rem;
+}
